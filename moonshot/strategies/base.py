@@ -1812,6 +1812,8 @@ class Moonshot(
         Returns a DataFrame of current positions and open orders, for the
         purpose of generating an order diff in live trading.
         """
+        # _FORCE_POSITIONS_AND_ORDERS, though private, is in use by end users to preserve
+        # backwards compatibility and should be treated as public.
         if self.review_date and not getattr(self, "_FORCE_POSITIONS_AND_ORDERS", False):
             return pd.DataFrame(columns=["Sid","Account","Quantity"])
 
