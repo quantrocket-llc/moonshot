@@ -1320,7 +1320,7 @@ class Moonshot(
 
         label_sids : bool
             replace <Sid> with <Symbol>(<Sid>) in columns in output
-            for better readability (default True)
+            for better readability (default False)
 
         no_cache : bool
             don't use cached files even if available. Using cached files speeds
